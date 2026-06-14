@@ -1,0 +1,11 @@
+{
+  "name": "harbor-backtest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Harbor economic backtest — does volatility-gated parking beat a passive LP? Real hourly ETH/USDC data, honest distribution.",
+  "scripts": {
+    "backtest": "node backtest.mjs",
+    "fetch": "bash fetch-data.sh"
+  }
+}
