@@ -1,0 +1,1872 @@
+{
+  "meta": {
+    "V0": 10000,
+    "FEE_TIER": 0.003,
+    "POOL_TVL": 150000000,
+    "DEX_SHARE": 0.012,
+    "BLENDED_LEND_APY": 0.022,
+    "GAS_PER_SWITCH": 0.5,
+    "detector": {
+      "parkBps": 500,
+      "activateBps": 200,
+      "breachObs": 3,
+      "calmObs": 3,
+      "emaW": 0.875,
+      "latencyHrs": 2
+    },
+    "generated": "run npm run backtest"
+  },
+  "scenarios": [
+    {
+      "label": "Aug 2024 yen-carry (tail crash)",
+      "kind": "crash",
+      "bars": 744,
+      "p0": 3235.01,
+      "pEnd": 2513.01,
+      "drawdownPct": -31.1,
+      "feeRuns": [
+        {
+          "feeMult": 0.5,
+          "hold": 8884,
+          "passiveLP": 8849,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 8852,
+              "edgeVsPassivePct": 0.04,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 8857,
+              "edgeVsPassivePct": 0.09,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 8859,
+              "edgeVsPassivePct": 0.12,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 8862,
+              "edgeVsPassivePct": 0.15,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 8867,
+              "edgeVsPassivePct": 0.21,
+              "switches": 4,
+              "hoursParked": 490
+            }
+          ],
+          "bestDeriskFrac": 1,
+          "bestEdgePct": 0.21
+        },
+        {
+          "feeMult": 1,
+          "hold": 8884,
+          "passiveLP": 8883,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 8881,
+              "edgeVsPassivePct": -0.03,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 8880,
+              "edgeVsPassivePct": -0.03,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 8880,
+              "edgeVsPassivePct": -0.03,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 8880,
+              "edgeVsPassivePct": -0.04,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 8880,
+              "edgeVsPassivePct": -0.04,
+              "switches": 4,
+              "hoursParked": 490
+            }
+          ],
+          "bestDeriskFrac": 0.25,
+          "bestEdgePct": -0.03
+        },
+        {
+          "feeMult": 2,
+          "hold": 8884,
+          "passiveLP": 8953,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 8939,
+              "edgeVsPassivePct": -0.15,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 8928,
+              "edgeVsPassivePct": -0.28,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 8923,
+              "edgeVsPassivePct": -0.33,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 8916,
+              "edgeVsPassivePct": -0.41,
+              "switches": 4,
+              "hoursParked": 490
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 8904,
+              "edgeVsPassivePct": -0.54,
+              "switches": 4,
+              "hoursParked": 490
+            }
+          ],
+          "bestDeriskFrac": 0.25,
+          "bestEdgePct": -0.15
+        }
+      ],
+      "impliedFeeAprPct": 9.1,
+      "concentrated": {
+        "widths": [
+          {
+            "rangePct": 10,
+            "concMult": 10.5,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 8025,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 8373,
+                    "edgeVsPassivePct": 4.33
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 8381,
+                    "edgeVsPassivePct": 4.43
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 8384,
+                    "edgeVsPassivePct": 4.46
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 8388,
+                    "edgeVsPassivePct": 4.52
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 8396,
+                    "edgeVsPassivePct": 4.62
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 4.62
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 8062,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 8460,
+                    "edgeVsPassivePct": 4.93
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 8464,
+                    "edgeVsPassivePct": 4.98
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 8466,
+                    "edgeVsPassivePct": 5.01
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 8469,
+                    "edgeVsPassivePct": 5.04
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 8474,
+                    "edgeVsPassivePct": 5.1
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 5.1
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 8136,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 8633,
+                    "edgeVsPassivePct": 6.1
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 8632,
+                    "edgeVsPassivePct": 6.09
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 8631,
+                    "edgeVsPassivePct": 6.08
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 8630,
+                    "edgeVsPassivePct": 6.07
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 8629,
+                    "edgeVsPassivePct": 6.06
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 6.1
+              }
+            ]
+          },
+          {
+            "rangePct": 25,
+            "concMult": 4.4,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 8553,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 8841,
+                    "edgeVsPassivePct": 3.37
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 8866,
+                    "edgeVsPassivePct": 3.66
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 8875,
+                    "edgeVsPassivePct": 3.77
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 8890,
+                    "edgeVsPassivePct": 3.95
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 8915,
+                    "edgeVsPassivePct": 4.24
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 4.24
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 8676,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 8946,
+                    "edgeVsPassivePct": 3.1
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 8950,
+                    "edgeVsPassivePct": 3.16
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 8952,
+                    "edgeVsPassivePct": 3.18
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 8955,
+                    "edgeVsPassivePct": 3.22
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 8960,
+                    "edgeVsPassivePct": 3.27
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 3.27
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 8924,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9155,
+                    "edgeVsPassivePct": 2.59
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9120,
+                    "edgeVsPassivePct": 2.2
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9106,
+                    "edgeVsPassivePct": 2.04
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9086,
+                    "edgeVsPassivePct": 1.81
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9051,
+                    "edgeVsPassivePct": 1.43
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 2.59
+              }
+            ]
+          },
+          {
+            "rangePct": 50,
+            "concMult": 2.4,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 8928,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9065,
+                    "edgeVsPassivePct": 1.54
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9088,
+                    "edgeVsPassivePct": 1.8
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9098,
+                    "edgeVsPassivePct": 1.91
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9112,
+                    "edgeVsPassivePct": 2.06
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9135,
+                    "edgeVsPassivePct": 2.32
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 2.32
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 9010,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9134,
+                    "edgeVsPassivePct": 1.38
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9144,
+                    "edgeVsPassivePct": 1.49
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9149,
+                    "edgeVsPassivePct": 1.54
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9155,
+                    "edgeVsPassivePct": 1.6
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9165,
+                    "edgeVsPassivePct": 1.72
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 1.72
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 9175,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9273,
+                    "edgeVsPassivePct": 1.07
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9257,
+                    "edgeVsPassivePct": 0.89
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9250,
+                    "edgeVsPassivePct": 0.82
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9241,
+                    "edgeVsPassivePct": 0.71
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9224,
+                    "edgeVsPassivePct": 0.53
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 1.07
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Nov 2022 FTX (sustained crash)",
+      "kind": "crash",
+      "bars": 720,
+      "p0": 1570.11,
+      "pEnd": 1294.46,
+      "drawdownPct": -34.9,
+      "feeRuns": [
+        {
+          "feeMult": 0.5,
+          "hold": 9122,
+          "passiveLP": 9113,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 9115,
+              "edgeVsPassivePct": 0.02,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 9118,
+              "edgeVsPassivePct": 0.05,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 9119,
+              "edgeVsPassivePct": 0.06,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 9120,
+              "edgeVsPassivePct": 0.08,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 9123,
+              "edgeVsPassivePct": 0.11,
+              "switches": 1,
+              "hoursParked": 544
+            }
+          ],
+          "bestDeriskFrac": 1,
+          "bestEdgePct": 0.11
+        },
+        {
+          "feeMult": 1,
+          "hold": 9122,
+          "passiveLP": 9146,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 9143,
+              "edgeVsPassivePct": -0.04,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 9139,
+              "edgeVsPassivePct": -0.08,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 9138,
+              "edgeVsPassivePct": -0.09,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 9136,
+              "edgeVsPassivePct": -0.12,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 9132,
+              "edgeVsPassivePct": -0.15,
+              "switches": 1,
+              "hoursParked": 544
+            }
+          ],
+          "bestDeriskFrac": 0.25,
+          "bestEdgePct": -0.04
+        },
+        {
+          "feeMult": 2,
+          "hold": 9122,
+          "passiveLP": 9213,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 9197,
+              "edgeVsPassivePct": -0.17,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 9182,
+              "edgeVsPassivePct": -0.34,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 9176,
+              "edgeVsPassivePct": -0.4,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 9167,
+              "edgeVsPassivePct": -0.5,
+              "switches": 1,
+              "hoursParked": 544
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 9151,
+              "edgeVsPassivePct": -0.67,
+              "switches": 1,
+              "hoursParked": 544
+            }
+          ],
+          "bestDeriskFrac": 0.25,
+          "bestEdgePct": -0.17
+        }
+      ],
+      "impliedFeeAprPct": 8.8,
+      "concentrated": {
+        "widths": [
+          {
+            "rangePct": 10,
+            "concMult": 10.5,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 8593,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 8658,
+                    "edgeVsPassivePct": 0.76
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 8724,
+                    "edgeVsPassivePct": 1.52
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 8750,
+                    "edgeVsPassivePct": 1.83
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 8789,
+                    "edgeVsPassivePct": 2.29
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 8855,
+                    "edgeVsPassivePct": 3.05
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 3.05
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 8707,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 8769,
+                    "edgeVsPassivePct": 0.71
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 8831,
+                    "edgeVsPassivePct": 1.42
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 8856,
+                    "edgeVsPassivePct": 1.71
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 8893,
+                    "edgeVsPassivePct": 2.13
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 8955,
+                    "edgeVsPassivePct": 2.85
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 2.85
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 8936,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 8991,
+                    "edgeVsPassivePct": 0.61
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9046,
+                    "edgeVsPassivePct": 1.22
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9068,
+                    "edgeVsPassivePct": 1.47
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9100,
+                    "edgeVsPassivePct": 1.84
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9155,
+                    "edgeVsPassivePct": 2.45
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 2.45
+              }
+            ]
+          },
+          {
+            "rangePct": 25,
+            "concMult": 4.4,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 8994,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9023,
+                    "edgeVsPassivePct": 0.31
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9051,
+                    "edgeVsPassivePct": 0.63
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9063,
+                    "edgeVsPassivePct": 0.76
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9080,
+                    "edgeVsPassivePct": 0.95
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9108,
+                    "edgeVsPassivePct": 1.27
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 1.27
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 9116,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9124,
+                    "edgeVsPassivePct": 0.09
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9133,
+                    "edgeVsPassivePct": 0.19
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9137,
+                    "edgeVsPassivePct": 0.23
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9142,
+                    "edgeVsPassivePct": 0.28
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9151,
+                    "edgeVsPassivePct": 0.38
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 0.38
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 9359,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9328,
+                    "edgeVsPassivePct": -0.33
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9297,
+                    "edgeVsPassivePct": -0.66
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9285,
+                    "edgeVsPassivePct": -0.8
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9266,
+                    "edgeVsPassivePct": -0.99
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9236,
+                    "edgeVsPassivePct": -1.32
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": -0.33
+              }
+            ]
+          },
+          {
+            "rangePct": 50,
+            "concMult": 2.4,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 9225,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9236,
+                    "edgeVsPassivePct": 0.12
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9248,
+                    "edgeVsPassivePct": 0.25
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9253,
+                    "edgeVsPassivePct": 0.3
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9260,
+                    "edgeVsPassivePct": 0.38
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9272,
+                    "edgeVsPassivePct": 0.51
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": 0.51
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 9304,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9301,
+                    "edgeVsPassivePct": -0.03
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9299,
+                    "edgeVsPassivePct": -0.05
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9298,
+                    "edgeVsPassivePct": -0.06
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9297,
+                    "edgeVsPassivePct": -0.08
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9294,
+                    "edgeVsPassivePct": -0.1
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": -0.03
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 9462,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9431,
+                    "edgeVsPassivePct": -0.33
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9400,
+                    "edgeVsPassivePct": -0.65
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9388,
+                    "edgeVsPassivePct": -0.78
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9370,
+                    "edgeVsPassivePct": -0.97
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9340,
+                    "edgeVsPassivePct": -1.29
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": -0.33
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Mar 2023 USDC depeg (V-shape whipsaw)",
+      "kind": "whipsaw",
+      "bars": 743,
+      "p0": 1601.73,
+      "pEnd": 1821.52,
+      "drawdownPct": -24.9,
+      "feeRuns": [
+        {
+          "feeMult": 0.5,
+          "hold": 10686,
+          "passiveLP": 10706,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 10707,
+              "edgeVsPassivePct": 0,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 10708,
+              "edgeVsPassivePct": 0.01,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 10708,
+              "edgeVsPassivePct": 0.02,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 10709,
+              "edgeVsPassivePct": 0.02,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 10710,
+              "edgeVsPassivePct": 0.03,
+              "switches": 2,
+              "hoursParked": 69
+            }
+          ],
+          "bestDeriskFrac": 1,
+          "bestEdgePct": 0.03
+        },
+        {
+          "feeMult": 1,
+          "hold": 10686,
+          "passiveLP": 10749,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 10748,
+              "edgeVsPassivePct": -0.01,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 10747,
+              "edgeVsPassivePct": -0.01,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 10747,
+              "edgeVsPassivePct": -0.01,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 10747,
+              "edgeVsPassivePct": -0.01,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 10747,
+              "edgeVsPassivePct": -0.01,
+              "switches": 2,
+              "hoursParked": 69
+            }
+          ],
+          "bestDeriskFrac": 0.25,
+          "bestEdgePct": -0.01
+        },
+        {
+          "feeMult": 2,
+          "hold": 10686,
+          "passiveLP": 10833,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 10830,
+              "edgeVsPassivePct": -0.03,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 10827,
+              "edgeVsPassivePct": -0.06,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 10826,
+              "edgeVsPassivePct": -0.07,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 10824,
+              "edgeVsPassivePct": -0.08,
+              "switches": 2,
+              "hoursParked": 69
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 10822,
+              "edgeVsPassivePct": -0.11,
+              "switches": 2,
+              "hoursParked": 69
+            }
+          ],
+          "bestDeriskFrac": 0.25,
+          "bestEdgePct": -0.03
+        }
+      ],
+      "impliedFeeAprPct": 9.8,
+      "concentrated": {
+        "widths": [
+          {
+            "rangePct": 10,
+            "concMult": 10.5,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 10498,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10199,
+                    "edgeVsPassivePct": -2.85
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10221,
+                    "edgeVsPassivePct": -2.63
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10230,
+                    "edgeVsPassivePct": -2.55
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10244,
+                    "edgeVsPassivePct": -2.42
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10266,
+                    "edgeVsPassivePct": -2.21
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": -2.21
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 10764,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10360,
+                    "edgeVsPassivePct": -3.75
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10376,
+                    "edgeVsPassivePct": -3.6
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10382,
+                    "edgeVsPassivePct": -3.54
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10392,
+                    "edgeVsPassivePct": -3.45
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10408,
+                    "edgeVsPassivePct": -3.31
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": -3.31
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 11295,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10683,
+                    "edgeVsPassivePct": -5.42
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10685,
+                    "edgeVsPassivePct": -5.4
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10686,
+                    "edgeVsPassivePct": -5.39
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10688,
+                    "edgeVsPassivePct": -5.38
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10690,
+                    "edgeVsPassivePct": -5.36
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": -5.36
+              }
+            ]
+          },
+          {
+            "rangePct": 25,
+            "concMult": 4.4,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 10607,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10489,
+                    "edgeVsPassivePct": -1.11
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10500,
+                    "edgeVsPassivePct": -1.01
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10504,
+                    "edgeVsPassivePct": -0.96
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10511,
+                    "edgeVsPassivePct": -0.9
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10522,
+                    "edgeVsPassivePct": -0.8
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": -0.8
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 10792,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10668,
+                    "edgeVsPassivePct": -1.15
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10674,
+                    "edgeVsPassivePct": -1.1
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10676,
+                    "edgeVsPassivePct": -1.08
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10679,
+                    "edgeVsPassivePct": -1.05
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10685,
+                    "edgeVsPassivePct": -0.99
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": -0.99
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 11164,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 11027,
+                    "edgeVsPassivePct": -1.23
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 11022,
+                    "edgeVsPassivePct": -1.28
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 11019,
+                    "edgeVsPassivePct": -1.3
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 11016,
+                    "edgeVsPassivePct": -1.33
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 11011,
+                    "edgeVsPassivePct": -1.37
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": -1.23
+              }
+            ]
+          },
+          {
+            "rangePct": 50,
+            "concMult": 2.4,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 10535,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10483,
+                    "edgeVsPassivePct": -0.49
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10489,
+                    "edgeVsPassivePct": -0.44
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10491,
+                    "edgeVsPassivePct": -0.42
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10494,
+                    "edgeVsPassivePct": -0.39
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10500,
+                    "edgeVsPassivePct": -0.33
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": -0.33
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 10635,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10579,
+                    "edgeVsPassivePct": -0.52
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10582,
+                    "edgeVsPassivePct": -0.5
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10583,
+                    "edgeVsPassivePct": -0.49
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10585,
+                    "edgeVsPassivePct": -0.47
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10587,
+                    "edgeVsPassivePct": -0.45
+                  }
+                ],
+                "bestDeriskFrac": 1,
+                "bestEdgePct": -0.45
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 10833,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10771,
+                    "edgeVsPassivePct": -0.57
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10768,
+                    "edgeVsPassivePct": -0.6
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10767,
+                    "edgeVsPassivePct": -0.61
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10765,
+                    "edgeVsPassivePct": -0.63
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10761,
+                    "edgeVsPassivePct": -0.66
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": -0.57
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Jun 2024 sideways (choppy range)",
+      "kind": "chop",
+      "bars": 720,
+      "p0": 3764.15,
+      "pEnd": 3438.16,
+      "drawdownPct": -15.9,
+      "feeRuns": [
+        {
+          "feeMult": 0.5,
+          "hold": 9567,
+          "passiveLP": 9589,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 9589,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 9589,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 9589,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 9589,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 9589,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            }
+          ],
+          "bestDeriskFrac": 0.25,
+          "bestEdgePct": 0
+        },
+        {
+          "feeMult": 1,
+          "hold": 9567,
+          "passiveLP": 9620,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 9620,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 9620,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 9620,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 9620,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 9620,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            }
+          ],
+          "bestDeriskFrac": 0.25,
+          "bestEdgePct": 0
+        },
+        {
+          "feeMult": 2,
+          "hold": 9567,
+          "passiveLP": 9684,
+          "harbor": [
+            {
+              "deriskFrac": 0.25,
+              "terminal": 9684,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 0.5,
+              "terminal": 9684,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 0.6,
+              "terminal": 9684,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 0.75,
+              "terminal": 9684,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            },
+            {
+              "deriskFrac": 1,
+              "terminal": 9684,
+              "edgeVsPassivePct": 0,
+              "switches": 0,
+              "hoursParked": 0
+            }
+          ],
+          "bestDeriskFrac": 0.25,
+          "bestEdgePct": 0
+        }
+      ],
+      "impliedFeeAprPct": 7.9,
+      "concentrated": {
+        "widths": [
+          {
+            "rangePct": 10,
+            "concMult": 10.5,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 9681,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9681,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9681,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9681,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9681,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9681,
+                    "edgeVsPassivePct": 0
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 0
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 9975,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9975,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9975,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9975,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9975,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9975,
+                    "edgeVsPassivePct": 0
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 0
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 10562,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10562,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10562,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10562,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10562,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10562,
+                    "edgeVsPassivePct": 0
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 0
+              }
+            ]
+          },
+          {
+            "rangePct": 25,
+            "concMult": 4.4,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 9677,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9677,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9677,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9677,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9677,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9677,
+                    "edgeVsPassivePct": 0
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 0
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 9817,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9817,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9817,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9817,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9817,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9817,
+                    "edgeVsPassivePct": 0
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 0
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 10097,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 10097,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 10097,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 10097,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 10097,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 10097,
+                    "edgeVsPassivePct": 0
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 0
+              }
+            ]
+          },
+          {
+            "rangePct": 50,
+            "concMult": 2.4,
+            "feeRuns": [
+              {
+                "feeMult": 0.5,
+                "passiveConc": 9700,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9700,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9700,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9700,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9700,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9700,
+                    "edgeVsPassivePct": 0
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 0
+              },
+              {
+                "feeMult": 1,
+                "passiveConc": 9775,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9775,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9775,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9775,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9775,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9775,
+                    "edgeVsPassivePct": 0
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 0
+              },
+              {
+                "feeMult": 2,
+                "passiveConc": 9926,
+                "harbor": [
+                  {
+                    "deriskFrac": 0.25,
+                    "terminal": 9926,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.5,
+                    "terminal": 9926,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.6,
+                    "terminal": 9926,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 0.75,
+                    "terminal": 9926,
+                    "edgeVsPassivePct": 0
+                  },
+                  {
+                    "deriskFrac": 1,
+                    "terminal": 9926,
+                    "edgeVsPassivePct": 0
+                  }
+                ],
+                "bestDeriskFrac": 0.25,
+                "bestEdgePct": 0
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "referenceBandPct": 25,
+  "recommendedDeriskFrac": 1,
+  "recommendedDeriskBps": 10000
+}

@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink-950: #060d18;
+  --ink-900: #0a1526;
+  --brass-400: #d9af5f;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink-950 text-foam font-mono antialiased;
+  background-image:
+    radial-gradient(1200px 600px at 80% -10%, rgba(38, 70, 110, 0.35), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(20, 45, 75, 0.45), transparent 55%);
+}
+
+/* paper grain over everything */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+  z-index: 50;
+}
+
+.panel {
+  @apply rounded-lg border border-ink-600/60 bg-ink-900/80 backdrop-blur-sm;
+  box-shadow:
+    inset 0 1px 0 rgba(233, 241, 247, 0.04),
+    0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.brass-rim {
+  border-color: rgba(217, 175, 95, 0.35);
+  box-shadow:
+    inset 0 0 0 1px rgba(217, 175, 95, 0.12),
+    0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.label {
+  @apply text-[10px] uppercase tracking-[0.22em] text-mist;
+}
+
+.readout {
+  @apply font-mono tabular-nums;
+}
+
+/* slow rolling waves under the hero banner */
+.waves {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 56px;
+  overflow: hidden;
+  opacity: 0.5;
+  pointer-events: none;
+}
+.waves svg {
+  position: absolute;
+  bottom: -4px;
+  width: 200%;
+  animation: drift 14s linear infinite;
+}
+.waves svg:nth-child(2) {
+  opacity: 0.5;
+  animation-duration: 23s;
+  animation-direction: reverse;
+  bottom: 4px;
+}
+@keyframes drift {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.storm .waves svg {
+  animation-duration: 4s;
+}
+.storm .waves svg:nth-child(2) {
+  animation-duration: 6.5s;
+}
+
+/* beacon pulse on the state lamp */
+.lamp {
+  position: relative;
+}
+.lamp::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 9999px;
+  border: 1px solid currentColor;
+  opacity: 0;
+  animation: beacon 2.6s ease-out infinite;
+}
+@keyframes beacon {
+  0% { transform: scale(0.6); opacity: 0.7; }
+  70% { transform: scale(1.5); opacity: 0; }
+  100% { opacity: 0; }
+}
+
+button {
+  @apply transition-colors duration-150;
+}
+.btn {
+  @apply rounded border border-brass-500/50 bg-brass-500/10 px-4 py-2 text-sm text-brass-300 hover:bg-brass-500/20 disabled:opacity-40 disabled:cursor-not-allowed;
+}
+.btn-ghost {
+  @apply rounded border border-ink-600 px-3 py-1.5 text-xs text-mist hover:text-foam hover:border-mist;
+}
+input {
+  @apply w-full rounded border border-ink-600 bg-ink-950/80 px-3 py-2 text-sm text-foam outline-none focus:border-brass-500/60;
+}
